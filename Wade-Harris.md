@@ -3,14 +3,14 @@
 Wade Harris, better known as 'wadebraid' on-line, is a character in the Chronospace universe and the protagonist of 'Chronospace Dreamscape!'. He will play a protagonistic role in 'Chronospace Mojave!', aiding protagonist Jöel Kinnunen.
 
 ## Personal details
-Wade was born on May 26th, 1981 to unseen parents, making him "18 years, 221 months, 961 weeks, and 6,732 days" old during 'Dreamscape!', as stated in Episode Two.
+Wade was born on May 26th, 1981 to unseen parents, making him "18 years, 221 months, 961 weeks, and 6,732 days" old during 'Dreamscape!', as stated in 'EXPLORER.EXE IS NOT RESPONDING'.
 **_(This is actually his age presented in different time standards, not the amount of months, weeks and days since his birth. The actual amount of time between his birth and October 31st, 1999 is 18 years, 5 months and 5 days.)_**
 
 Wade is shown to have advanced knowledge of computers and how they work as demonstrated several times in the series, however other characters are shown to have more experience than him, most of which being antagonistic characters.
 
 Sometime in 1991, Wade met Wallace Clark and Betty Kristoff while attending an orientation session, and befriended them. Their friendship is implied to be extremely strong, as they are all close during the events of 'Dreamscape!'. **_(Despite this, Wade did not appear to be affected by their demise on November 5th, 1999, though this was likely due to him being near-death himself.)_**
 
-He has some sort of implied superiority over Wallace, as he often enacts authoritarian actions on him, often times being bullying him for his primitive taste in technology, though he did enact a physical action on him at least once during Episode Two.
+He has some sort of implied superiority over Wallace, as he often enacts authoritarian actions on him, often times being bullying him for his primitive taste in technology, though he did enact a physical action on him at least once during 'EXPLORER.EXE IS NOT RESPONDING'.
 
 ## Before Dreamscape!
 5 years prior to the events of 'Dreamscape!', in 1994, Wade learned of an incident in which Chronospace, a seemingly normal company, was broken into, becoming one of the biggest break-ins in digital history. An anonymous Internet hacker successfully breached their internal systems and leaked a multitude of assets relating to employee termination and resignation due to unwell working conditions. Being young at this time, Wade didn't think much of it, and ignored it.
@@ -36,7 +36,7 @@ In 2004, Wade narrowly avoided being killed in The Big Boom due to a power outag
 One year later, in 2005, Wade assists novice Internet hacker Jöel Kinnunen in breaking into Chronosoft's Mojave! software after another Boom event was attempted. He is implied to survive these events.
 
 ## After Dreamscape! and Mojave!
-Wade appears briefly in 2023 during the Epilogue of Episode Seven, revealing to the reader that he has since married and adopted an unknown number of children.
+Wade appears briefly in 2023 during the Epilogue of 'CONTROL + ALT + DELETE', revealing to the reader that he has since married and adopted an unknown number of children.
 
 ## As the reader
-He is the character, or 'vessel', that the reader sees the world of 'Dreamscape!' through, and is often presented as outright being the reader themself, only being referred to with first-person pronouns. Furthermore, the reader is credited as 'playing' Wade during the ending of Episode Seven, which solidifies this simple little Easter egg.
+He is the character, or 'vessel', that the reader sees the world of 'Dreamscape!' through, and is often presented as outright being the reader themself, only being referred to with first-person pronouns. Furthermore, the reader is credited as 'playing' Wade during the ending of 'CONTROL + ALT + DELETE, which solidifies this simple little Easter egg.
