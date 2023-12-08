@@ -7,7 +7,7 @@ The "novels" both focus heavily on corruption and hacking, with both protagonist
 Pages are always readable on the right side of the screen, but will be grouped below for easier access.
 ## Characters of the Chronospace universe
 ### Dreamscape!
-[Wade Harris (You)](https://github.com/Cinnapoodle/chronospace-dreamscape/wiki/Wade-Harris)
+[Wade Harris (You)](https://github.com/Cinnapoodle/chronospace/wiki/Wade-Harris)
 
 ### Mojave!
-[Jöel Kinnunen (You)](https://github.com/Cinnapoodle/chronospace-dreamscape/wiki/J%C3%B6el-Kinnunen)
+[Jöel Kinnunen (You)](https://github.com/Cinnapoodle/chronospace/wiki/J%C3%B6el-Kinnunen)
