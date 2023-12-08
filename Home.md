@@ -4,4 +4,4 @@ Chronospace is a series of written works hosted on the Internet, focusing on an 
 The "novels" both focus heavily on corruption and hacking, with both protagonists being Internet hackers, and sharing the same goal: to save the Internet.
 
 
-_Pages and categories will be listed here as they are created._
+Pages are readable on the right side of the screen.
